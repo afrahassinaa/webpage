@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Fees &amp; Faculty | EliteCA Academy</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-dim": "#cfdaf1",
+                    "surface-variant": "#d8e3fa",
+                    "outline-variant": "#c5c6ce",
+                    "surface": "#f9f9ff",
+                    "on-tertiary-fixed-variant": "#454748",
+                    "outline": "#75777e",
+                    "surface-tint": "#4e5f7e",
+                    "on-error-container": "#93000a",
+                    "surface-container-low": "#f0f3ff",
+                    "on-surface": "#111c2c",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed": "#d7e2ff",
+                    "on-primary-fixed": "#081b38",
+                    "on-tertiary-container": "#909293",
+                    "secondary-fixed-dim": "#e9c176",
+                    "primary-fixed-dim": "#b6c7eb",
+                    "primary": "#031632",
+                    "on-primary": "#ffffff",
+                    "background": "#f9f9ff",
+                    "tertiary": "#141718",
+                    "error": "#ba1a1a",
+                    "on-primary-container": "#8293b5",
+                    "on-surface-variant": "#44474d",
+                    "inverse-primary": "#b6c7eb",
+                    "inverse-on-surface": "#ebf1ff",
+                    "tertiary-container": "#292b2c",
+                    "on-secondary-container": "#785a1a",
+                    "on-secondary-fixed": "#261900",
+                    "surface-container": "#e7eeff",
+                    "tertiary-fixed-dim": "#c5c7c8",
+                    "on-tertiary-fixed": "#191c1d",
+                    "secondary-fixed": "#ffdea5",
+                    "on-background": "#111c2c",
+                    "surface-bright": "#f9f9ff",
+                    "tertiary-fixed": "#e1e3e4",
+                    "surface-container-high": "#dee8ff",
+                    "on-secondary": "#ffffff",
+                    "primary-container": "#1a2b48",
+                    "on-error": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "on-primary-fixed-variant": "#374765",
+                    "inverse-surface": "#263142",
+                    "secondary-container": "#fed488",
+                    "secondary": "#775a19",
+                    "on-secondary-fixed-variant": "#5d4201",
+                    "surface-container-highest": "#d8e3fa"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-desktop": "40px",
+                    "section-gap": "80px",
+                    "margin-mobile": "16px",
+                    "gutter": "24px",
+                    "base": "8px",
+                    "container-max": "1200px"
+            },
+            "fontFamily": {
+                    "display-lg-mobile": ["Playfair Display"],
+                    "body-sm": ["Inter"],
+                    "display-lg": ["Playfair Display"],
+                    "headline-sm": ["Playfair Display"],
+                    "label-bold": ["Inter"],
+                    "headline-md": ["Playfair Display"],
+                    "body-lg": ["Inter"],
+                    "body-md": ["Inter"]
+            },
+            "fontSize": {
+                    "display-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "body-sm": ["14px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "label-bold": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .animate-bounce-subtle {
+            animation: bounce-subtle 3s infinite;
+        }
+        @keyframes bounce-subtle {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(226, 232, 240, 0.5);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/95 dark:bg-primary/95 backdrop-blur-md border-b border-outline-variant/30 shadow-sm h-20">
+<div class="flex justify-between items-center h-full px-margin-desktop max-w-container-max mx-auto">
+<div class="text-headline-sm font-headline-sm font-bold text-primary dark:text-primary-fixed-dim">EliteCA Academy</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-primary-fixed-variant hover:text-primary transition-colors" href="#">Home</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-primary-fixed-variant hover:text-primary transition-colors" href="#">Courses</a>
+<a class="font-body-md text-body-md text-primary dark:text-secondary-fixed border-b-2 border-secondary font-bold pb-1" href="#">Faculty</a>
+<a class="font-body-md text-body-md text-primary dark:text-secondary-fixed border-b-2 border-secondary font-bold pb-1" href="#">Fees</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-primary-fixed-variant hover:text-primary transition-colors" href="#">Contact</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-primary p-2 hover:bg-surface-container-low rounded-full transition-all duration-200">dark_mode</button>
+<button class="hidden lg:block px-6 py-2 border-2 border-secondary text-secondary font-label-bold text-label-bold rounded-lg hover:bg-secondary/5 transition-all">Brochure</button>
+<button class="px-6 py-2 bg-primary text-on-primary font-label-bold text-label-bold rounded-lg hover:opacity-90 active:scale-95 transition-transform">Enquiry</button>
+</div>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative py-section-gap overflow-hidden bg-surface-container-lowest">
+
+<div class="max-w-container-max mx-auto px-margin-desktop relative z-10">
+<div class="max-w-3xl">
+<h1 class="font-display-lg text-display-lg text-primary mb-6">Invest in Your Professional Excellence</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10">Transparent fee structures and mentorship from India's most distinguished Chartered Accountants.</p>
+<div class="flex gap-4">
+<span class="inline-flex items-center gap-2 px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-label-bold font-label-bold">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+                            ICAI COMPLIANT
+                        </span>
+<span class="inline-flex items-center gap-2 px-4 py-2 bg-primary-container text-on-primary-container rounded-full text-label-bold font-label-bold">
+<span class="material-symbols-outlined text-[18px]">workspace_premium</span>
+                            98% SUCCESS RATE
+                        </span>
+</div>
+</div>
+</div>
+</section>
+<!-- Fee Structure Section -->
+<section class="py-section-gap">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Fee Structure</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">Comprehensive financial plans designed to support your CA journey with flexible payment options and merit-based rewards.</p>
+</div>
+<div class="overflow-x-auto rounded-xl border border-outline-variant/30 shadow-sm">
+<table class="w-full text-left border-collapse bg-surface-container-lowest">
+<thead>
+<tr class="bg-primary text-on-primary">
+<th class="p-6 font-headline-sm text-headline-sm">Course Name</th>
+<th class="p-6 font-headline-sm text-headline-sm">Total Fees</th>
+<th class="p-6 font-headline-sm text-headline-sm">Registration</th>
+<th class="p-6 font-headline-sm text-headline-sm">EMI Details</th>
+<th class="p-6 font-headline-sm text-headline-sm">Scholarship</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/30">
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="p-6">
+<div class="font-bold text-primary">CA Foundation</div>
+<div class="text-body-sm text-on-surface-variant">Comprehensive 6-month batch</div>
+</td>
+<td class="p-6 font-body-lg text-primary">₹45,000</td>
+<td class="p-6 text-on-surface-variant">₹5,000</td>
+<td class="p-6">
+<div class="text-body-md">₹8,000 / month</div>
+<div class="text-label-bold text-secondary">0% Interest</div>
+</td>
+<td class="p-6">
+<div class="inline-flex items-center px-3 py-1 bg-secondary/10 text-secondary rounded-full text-label-bold">Up to 25% Off</div>
+</td>
+</tr>
+<tr class="bg-surface-container/30 border-l-4 border-secondary hover:bg-surface-container-low transition-colors group">
+<td class="p-6">
+<div class="font-bold text-primary flex items-center gap-2">
+                                        CA Intermediate (Both Groups)
+                                        <span class="bg-secondary-container text-on-secondary-container text-[10px] px-2 py-0.5 rounded-full uppercase tracking-wider">Most Popular</span>
+</div>
+<div class="text-body-sm text-on-surface-variant">Integrated 12-month program</div>
+</td>
+<td class="p-6 font-body-lg text-primary font-bold">₹1,10,000</td>
+<td class="p-6 text-on-surface-variant">₹15,000</td>
+<td class="p-6">
+<div class="text-body-md font-medium">₹10,000 / month</div>
+<div class="text-label-bold text-secondary">10 Installments</div>
+</td>
+<td class="p-6">
+<div class="inline-flex items-center px-3 py-1 bg-secondary/10 text-secondary rounded-full text-label-bold">Up to 40% Off</div>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="p-6">
+<div class="font-bold text-primary">CA Final</div>
+<div class="text-body-sm text-on-surface-variant">Advanced Mastery Program</div>
+</td>
+<td class="p-6 font-body-lg text-primary">₹1,45,000</td>
+<td class="p-6 text-on-surface-variant">₹20,000</td>
+<td class="p-6">
+<div class="text-body-md">₹12,500 / month</div>
+<div class="text-label-bold text-secondary">Custom Plans</div>
+</td>
+<td class="p-6">
+<div class="inline-flex items-center px-3 py-1 bg-secondary/10 text-secondary rounded-full text-label-bold">Ranker's Special</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="p-6 bg-surface-container-low rounded-xl border border-outline-variant/20">
+<span class="material-symbols-outlined text-secondary mb-4">payments</span>
+<h4 class="font-bold text-primary mb-2">Early Bird Discount</h4>
+<p class="text-body-sm text-on-surface-variant">Register 30 days before batch start to avail an additional 5% discount on total fees.</p>
+</div>
+<div class="p-6 bg-surface-container-low rounded-xl border border-outline-variant/20">
+<span class="material-symbols-outlined text-secondary mb-4">school</span>
+<h4 class="font-bold text-primary mb-2">Merit Scholarship</h4>
+<p class="text-body-sm text-on-surface-variant">Special fee waivers for students scoring above 80% in qualifying ICAI exams.</p>
+</div>
+<div class="p-6 bg-surface-container-low rounded-xl border border-outline-variant/20">
+<span class="material-symbols-outlined text-secondary mb-4">group</span>
+<h4 class="font-bold text-primary mb-2">Group Enrollment</h4>
+<p class="text-body-sm text-on-surface-variant">Groups of 3 or more students receive a collective 10% discount on registration.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Faculty Section -->
+<section class="py-section-gap bg-surface">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div class="max-w-2xl">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Meet Our Distinguished Faculty</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Learn from industry veterans and subject matter experts who bring years of practical professional experience into the classroom.</p>
+</div>
+<button class="px-8 py-3 bg-white border border-outline-variant text-primary font-bold rounded-lg hover:border-secondary transition-all flex items-center gap-2 shadow-sm">
+                        View All Faculty
+                        <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Faculty Card 1 -->
+<div class="group bg-surface-container-lowest rounded-xl border border-outline-variant/30 overflow-hidden hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+<div class="h-80 overflow-hidden relative">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="A professional studio portrait of a middle-aged male Chartered Accountant with a friendly and authoritative expression. He is wearing a sharp charcoal grey suit and white shirt. The lighting is soft and cinematic, highlighting his professional demeanor against a minimalist, high-key office background with subtle blue tones. The style is premium corporate photography, consistent with a high-end academic institution." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBul3ZWhr46q2RKWQPBbspJNZyAMsjAPJKGbO1992CFgzmiCI9m_Za7hWjTct6wWgNIyF1E88mIiZAdI97tuXeetpoL7UGZt2TJHMn0xZ88MGYOQvCU6s-4kBHAO-uWFhKYq1e5HPFMDm4Al_0zI8rru7WyA6JCnhzwVreSUQyJXkKTulj_yR1uaUQP4f0N0IU3gOKftS6W_Um-ETp2EGcFlHvfAvhwTgYgkuFhehBmLqcnxm0ZvtfG"/>
+<div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-primary/80 to-transparent p-6 translate-y-full group-hover:translate-y-0 transition-transform">
+<button class="w-full py-2 bg-secondary text-on-secondary text-label-bold font-label-bold rounded-lg">View Biography</button>
+</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-bold text-primary text-headline-sm">CA Rahul Sharma</h3>
+<span class="bg-secondary-container text-on-secondary-container text-[10px] px-2 py-0.5 rounded uppercase font-bold tracking-tighter">15+ Yrs</span>
+</div>
+<p class="text-secondary font-label-bold text-label-bold mb-4">FCA, DISA (ICAI)</p>
+<div class="space-y-2 border-t border-outline-variant/20 pt-4">
+<div class="flex items-center gap-2 text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-secondary">menu_book</span>
+                                    Direct Taxation
+                                </div>
+<div class="flex items-center gap-2 text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-secondary">history_edu</span>
+                                    International Tax
+                                </div>
+</div>
+</div>
+</div>
+<!-- Faculty Card 2 -->
+<div class="group bg-surface-container-lowest rounded-xl border border-outline-variant/30 overflow-hidden hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+<div class="h-80 overflow-hidden relative">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="A professional portrait of a female Chartered Accountant with a confident and approachable smile. She is wearing an elegant navy blue blazer over a light blue shirt. The background is a sophisticated, blurred library setting, creating an atmosphere of deep academic rigor and professional authority. The lighting is bright and clear, reflecting a modern light-mode UI aesthetic with soft, diffused shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdHlNKnapDJ0ggKYGMfYnhHEScRBqN0WWvfN_MUWiOPB_VKSUot62uX6_QmU2nyRCckmJjjeExHgZMcAO_GuF5j3N_7VojOBkah7W-sH8THNeV-MTFM53elWo7kI4yZ5FE074ucpWUtq3VkD_KmpS2D7StC1k5HxDhf239-G2a-b10b7fMDwNzHFPMQc2Yy4DGKe6tgp_i7EQPNq9AaylbjJWj7B9UTLyeTXTpVuzTvzTWL7Pj9z-H"/>
+<div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-primary/80 to-transparent p-6 translate-y-full group-hover:translate-y-0 transition-transform">
+<button class="w-full py-2 bg-secondary text-on-secondary text-label-bold font-label-bold rounded-lg">View Biography</button>
+</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-bold text-primary text-headline-sm">CA Priya Iyer</h3>
+<span class="bg-secondary-container text-on-secondary-container text-[10px] px-2 py-0.5 rounded uppercase font-bold tracking-tighter">12+ Yrs</span>
+</div>
+<p class="text-secondary font-label-bold text-label-bold mb-4">FCA, CS, M.Com</p>
+<div class="space-y-2 border-t border-outline-variant/20 pt-4">
+<div class="flex items-center gap-2 text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-secondary">calculate</span>
+                                    Financial Management
+                                </div>
+<div class="flex items-center gap-2 text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-secondary">analytics</span>
+                                    Economics for Finance
+                                </div>
+</div>
+</div>
+</div>
+<!-- Faculty Card 3 -->
+<div class="group bg-surface-container-lowest rounded-xl border border-outline-variant/30 overflow-hidden hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+<div class="h-80 overflow-hidden relative">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="A high-quality corporate photograph of a senior male Chartered Accountant. He is wearing a tailored grey suit and spectacles, conveying wisdom and professional depth. The setting is a minimalist modern office with large windows. The lighting is high-key and professional, with a clean and established feel that aligns with a premier CA coaching brand. The palette focuses on deep blues, greys, and crisp whites." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAV39mQyauvejbU_VHsL-Fow1Y95fbHijHk4XZ0uIaDjeBj4S_xBs05DWMfaDhUwb5INYbUFnQBBcFyg7KQnPLX6XFBeMrYIkRDHh840UEhXlSeQK8R6K--PScLiD6NTYFtY6hRA1_fhWIqxDeo0-dbgZjaBRXAvy-CHHpiut5Ndb3Prk4o3EE8ZV1FwsQN8yZSS6WQSZnfOcMPb2dgI_WvDnhTCwz0f9QPkE-R_ClyG3a8pSK-r_uI"/>
+<div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-primary/80 to-transparent p-6 translate-y-full group-hover:translate-y-0 transition-transform">
+<button class="w-full py-2 bg-secondary tex
+
